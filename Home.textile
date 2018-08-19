@@ -1,0 +1,12 @@
+Welcome to the Pokedex wiki!
+
+This pokedex use a MVP architecture. I try to use Mockito for Presenter Test.
+
+Dependency used : 
+Retrofit (com.squareup.retrofit2:retrofit:2.4.0)
+Gson Converter (com.squareup.retrofit2:converter-gson:2.4.0)
+Gson (com.google.code.gson:gson:2.8.4)
+RecyclerView (com.android.support:recyclerview-v7:27.1.1)
+ButterKnife (com.jakewharton:butterknife:8.8.1)
+Picasso (com.squareup.picasso:picasso:2.71828)
+Image Slider (com.nineoldandroids:library:2.4.0 & com.daimajia.slider:library:1.1.5@aar)
